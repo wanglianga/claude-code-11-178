@@ -1,0 +1,11 @@
+.git
+.gitignore
+fixture-src
+reports
+verify/node_modules
+verify/**/node_modules
+**/__pycache__
+*.pyc
+*.pyo
+*.log
+.DS_Store
